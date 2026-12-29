@@ -1,6 +1,6 @@
 # Teddy
 <img width="90" alt="teddy-logo" src="https://github.com/user-attachments/assets/67d0736b-19b9-4ba0-a06c-03d213135d68" align="right"/><br>
-> A Machine Learning library in C because I want to ragebait myself
+> A Machine Learning library in C because I want to ragebait myself - In works of being converted into a Small Language Model
 
 ## Preface
 I always had a deep appreciation for C as a language and the philosophy it follows. I then came across this [video](https://youtu.be/hL_n_GljC0I?si=qcqbFWwySUdKiIq) and I was genuinely impressed by what he did. I also have an interest in perceptrons and machine learning in general, hence it's safe to say that the video inspired me to make something like this. Teddy follows the same logic shown in the video (more or less) but it differs in implementation. I would also like to point out that Teddy is not vibecoded, in fact, 0% AI was used while building it. Although I did use AI to build the GIFs present in this README and the documentation of how Teddy functions simply because I didn't know how to make custom GIFs for this purpose and I didn't want to write docs. 
