@@ -20,9 +20,10 @@
   ITEM(TEDDY_STATUS_GUARD_STOPPED, "Stopped forcefully by run guard after checkpoint save")
 
 typedef enum {
-  #define TEDDY_STATUS_ENUM(status_code, status_message) status_code, TEDDY_STATUS_LIST(TEDDY_STATUS_ENUM)
+  #define TEDDY_STATUS_ENUM(status_code, status_message) status_code, 
+    TEDDY_STATUS_LIST(TEDDY_STATUS_ENUM)
   #undef TEDDY_STATUS_ENUM
-  TEDDY_STATUS_COUNT
+    TEDDY_STATUS_COUNT
 } TeddyStatus;
 
 const char *teddy_status_message(TeddyStatus status);

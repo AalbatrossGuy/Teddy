@@ -1,12 +1,12 @@
 #include "status.h"
-#include "assert.h"
 #include "assertions.h"
 
 #include <stdio.h>
 #include <stdlib.h>
 
 static const char *const teddy_status_messages[TEDDY_STATUS_COUNT] = {
-  #define TEDDY_STATUS_MESSAGE_ENTRY(status_code, status_message) status_message, TEDDY_STATUS_LIST(TEDDY_STATUS_MESSAGE_ENTRY)
+  #define TEDDY_STATUS_MESSAGE_ENTRY(status_code, status_message) status_message,
+    TEDDY_STATUS_LIST(TEDDY_STATUS_MESSAGE_ENTRY)
   #undef TEDDY_STATUS_MESSAGE_ENTRY
 };
 
