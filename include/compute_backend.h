@@ -150,7 +150,7 @@ typedef struct ComputeOperations {
 #undef COMPUTE_OPERATIONS_LIST_ENTRY
 
 typedef struct {
-  DeviceType device;
+  DeviceType device_type;
   void *device_handle;
   ComputeOperations operations;
 } ComputeBackend;
@@ -167,7 +167,7 @@ typedef struct {
 
 const ComputeOperations *compute_operations_cpu(void);
 #ifdef TEDDY_HAS_METAL
-  void compute_operations_metal(CompuComputeOperations *optable_out);
+  void compute_operations_metal(ComputeOperations *optable_out);
 #endif
 
 TEDDY_PREFLIGHT_CHECK TeddyStatus start_backend(const ComputeBackendRequest *request, ComputeBackend *backend_out);
